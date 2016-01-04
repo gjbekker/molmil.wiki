@@ -1,4 +1,5 @@
 ### Introduction
+Molmil is a feature-rich molecular viewer which has support for many file formats. This page describes the basic usage of Molmil.
 
 ### Controls
 After loading a structure in Molmil (e.g. <a href="http://gjbekker.github.io/molmil/#molmil.loadPDB('1crn')">1crn</a>), the structure can be rotated by pressing and holding the left mouse button and moving the mouse left-to-right and top-to-bottom. To zoom in or zoom out either use the mouse's scroll button or hold the mouse's right button and move the mouse top-to-bottom.
