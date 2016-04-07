@@ -18,6 +18,9 @@ A list of some simple CLI examples such as selecting, styling and coloring atoms
 #### <a href="https://github.com/gjbekker/molmil/wiki/Integrate-Molmil">Integrate Molmil</a>
 This page explains how to integrate Molmil onto your own web page/app.
 
+#### <a href="https://github.com/gjbekker/molmil/wiki/Molmil-integration-examples">Molmil integration examples</a>
+This page lists the available examples and demo pages for Molmil.
+
 #### <a href="https://github.com/gjbekker/molmil/wiki/Load-MD-trajectory-files">Load MD trajectory files</a>
 This page explains how to load MD trajectories and play them as animations.
 
