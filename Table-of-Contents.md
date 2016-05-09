@@ -30,3 +30,5 @@ This page lists the functions part of the Molmil API, available from either the 
 #### <a href="https://github.com/gjbekker/molmil/wiki/MPBF-format">MPBF format</a>
 Explains the Molmil Polygon Binary Format.
 
+####<a href="https://github.com/gjbekker/molmil/wiki/Usage-of-Molmil-on-the-web">Usage of Molmil on the web</a>
+Overview of known publicly available implementations and usage examples of Molmil.
