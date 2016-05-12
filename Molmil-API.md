@@ -76,6 +76,7 @@ Associative array <b>`molmil.settings_default`</b><br />
 - gro
 - mpbf
 - ccp4
+- obj
 - mdl
 - mol2
 - gromacs-trr
