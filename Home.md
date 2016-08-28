@@ -3,3 +3,6 @@ Molmil is available via <a target="_blank" href="http://gjbekker.github.io/molmi
 Documentation regarding the <a href="https://github.com/gjbekker/molmil/wiki/Molmil-API">Molmil API</a> used for extending Molmil or for the command line interface as well as more information regarding <a href="https://github.com/gjbekker/molmil/wiki/Integrate-Molmil">integrating Molmil</a> are available. An overview of all the help pages is available at the <a href="https://github.com/gjbekker/molmil/wiki/Table-of-Contents">Table of Contents</a> page.
 
 Requests for additional examples, information or functionality can be made either via <a href="https://github.com/gjbekker/molmil/issues">GitHub's Issues</a> function or <a href="http://pdbj.org/contact" target="_blank">PDBj's contact page</a>.
+
+If you use Molmil, please cite our paper:
+<a target="_blank" href="https://jcheminf.springeropen.com/articles/10.1186/s13321-016-0155-1">Molmil: a molecular viewer for the PDB and beyond</a>
