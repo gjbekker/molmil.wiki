@@ -32,3 +32,6 @@ Explains the Molmil Polygon Binary Format.
 
 ####<a href="https://github.com/gjbekker/molmil/wiki/Usage-of-Molmil-on-the-web">Usage of Molmil on the web</a>
 Overview of known publicly available implementations and usage examples of Molmil.
+
+####<a href="https://github.com/gjbekker/molmil/wiki/Deploying-without-a-public-web-server">Deploying without a public web server</a>
+Explains how to deploy custom data and Molmil scripts online without access to a public webserver.
