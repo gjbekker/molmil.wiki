@@ -61,7 +61,7 @@ Associative array <b>`molmil.settings_default`</b><br />
 ### IO
 <b>`molmil.loadFile(loc, format, cb, async, soup)`</b>: Loads a file via a URL
 - `loc`: url
-- `format`: one of /formats/
+- `format`: one of `formats`
 - `cb`: callback (soup, struc)
 - `async`: true/false
 - `soup`: molmil.viewer object to load the data into (optional in command-line mode)
@@ -100,8 +100,8 @@ Associative array <b>`molmil.settings_default`</b><br />
 
 ### Styling
 <b>`molmil.displayEntry(obj, dm, rebuildGeometry, soup)`</b>
-- `obj`: One of /object types/ described above
-- `dm`: One of /dm/ described below
+- `obj`: One of `object types` described above
+- `dm`: One of `dm` described below
 - `rebuildGeometry`: Indicates whether to rebuild the geometry after the style has been set (boolean)
 - `soup`: molmil.viewer object associated with the structure (optional in command-line mode)
 
@@ -123,8 +123,8 @@ Associative array <b>`molmil.settings_default`</b><br />
 - `molmil.displayMode_ChainSurfaceCG`: Low detail approximation of the surface of the molecule (similar to Chimera's multiscale surface)
 
 <b>`molmil.colorEntry(obj, cm, setting, rebuildGeometry, soup)`</b>
-- `obj`: One of /object types/ described above
-- `cm`: One of /cm/ described below
+- `obj`: One of `object types` described above
+- `cm`: One of `cm` described below
 - `setting`: rgba value in case cm = `molmil.molmil.colorEntry_Custom`
 - `rebuildGeometry`: Indicates whether to rebuild the geometry after the style has been set (boolean)
 - `soup`: molmil.viewer object associated with the structure (optional in command-line mode)
@@ -141,9 +141,9 @@ Associative array <b>`molmil.settings_default`</b><br />
 
 
 <b>`molmil.toggleBU(assembly_id, displayMode, colorMode, struct, soup)`</b>
-- `assyembly_id`: PDBx assembly id
-- `displayMode`: One of /displayModes/ described below
-- `colorMode`: One of /colorModes/ described below
+- `assyembly_id`: PDBx assembly id, select `-1` to disable the BU
+- `displayMode`: One of `displayModes` described below
+- `colorMode`: One of `colorModes` described below
 - `struct`: struct object to apply to (optional, defaults to first structure in soup)
 - `soup`: molmil.viewer object associated with the structure (optional in command-line mode)
 
