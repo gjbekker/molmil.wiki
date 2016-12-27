@@ -75,7 +75,7 @@ color red, res12345
 
 Style residues (res12345) as ball & stick:
 ```
-show ball_stick, bb
+show ball_stick, res12345
 ```
 
 #### Related pages
